@@ -83,11 +83,11 @@
       "borderClass": "border-accent-magenta",
       "description": "Growth is crafting the narrative of Milan's startup scene through design and storytelling, while finding creative and fun ways to engage our ecosystem, communicate START Milan's values, vision, and happenings, and build strong connections with students, industry partners, universities, and other initiatives.",
       "lead": {
-        "name": "Milda Jonikaitė",
+        "name": "Alena Chistiakova",
         "role": "Head of Growth",
-        "img": "photos_starties/milda-jonikaite.jpeg",
+        "img": "photos_starties/alena-chistiakova-board.jpg",
         "links": {
-          "linkedin": "https://www.linkedin.com/in/milda-jonikaitė/?skipRedirect=true",
+          "linkedin": "https://www.linkedin.com/in/chistyyakovva/",
           "website": ""
         }
       },
@@ -97,26 +97,26 @@
       },
       "people": [
         {
-          "name": "Milda Jonikaitė",
+          "name": "Alena Chistiakova",
           "role": "MD Growth",
+          "department": "Growth",
+          "active": true,
+          "img": "photos_starties/alena-chistiakova-board.jpg",
+          "size": 24,
+          "links": {
+            "linkedin": "https://www.linkedin.com/in/chistyyakovva/",
+            "website": ""
+          }
+        },
+        {
+          "name": "Milda Jonikaitė",
+          "role": "",
           "department": "Growth",
           "active": true,
           "img": "photos_starties/Milda.jpg",
           "size": 24,
           "links": {
             "linkedin": "https://www.linkedin.com/in/milda-jonikait%C4%97/",
-            "website": ""
-          }
-        },
-        {
-          "name": "Jessica Tran",
-          "role": "",
-          "department": "Growth",
-          "active": true,
-          "img": "photos_starties/jessica.jpg",
-          "size": 24,
-          "links": {
-            "linkedin": "https://www.linkedin.com/in/gia-linh-jessica-tran-254283344/",
             "website": ""
           }
         },
@@ -154,18 +154,6 @@
           "links": {
             "linkedin": "https://www.linkedin.com/in/rugile-orzekauskaite-052801327/",
             "website": ""
-          }
-        },
-        {
-          "name": "Alena Chistiakova",
-          "role": "",
-          "department": "Growth",
-          "active": true,
-          "img": "photos_starties/Alena-Chistiakova.jpeg",
-          "size": 24,
-          "links": {
-            "linkedin": "",
-            "website": "https://www.linkedin.com/in/chistyyakovva/"
           }
         },
         {
@@ -289,11 +277,11 @@
       "borderClass": "border-accent-gold",
       "description": "Partnerships focuses on strategy and collaberations to grow START Milan.",
       "lead": {
-        "name": "Alessandro De Simone",
+        "name": "Oyku Ozsut",
         "role": "Head of Partnerships",
-        "img": "photos_starties/alessandro-de-simone.jpeg",
+        "img": "photos_starties/oyku-ozsut-board.jpg",
         "links": {
-          "linkedin": "https://www.linkedin.com/in/alessandrodesimone-/?skipRedirect=true",
+          "linkedin": "https://www.linkedin.com/in/oykuozsut/",
           "website": ""
         }
       },
@@ -303,8 +291,20 @@
       },
       "people": [
         {
+          "name": "Oyku Ozsut",
+          "role": "MD Partnerships",
+          "department": "Partnerships",
+          "active": true,
+          "img": "photos_starties/oyku-ozsut-board.jpg",
+          "size": 24,
+          "links": {
+            "linkedin": "https://www.linkedin.com/in/oykuozsut/",
+            "website": ""
+          }
+        },
+        {
           "name": "Alessandro De Simone",
-          "role": "President & MD Partnerships",
+          "role": "President",
           "department": "Partnerships",
           "active": true,
           "img": "photos_starties/Alessandro.jpg",
@@ -363,18 +363,6 @@
           }
         },
         {
-          "name": "Oyku Ozsut",
-          "role": "",
-          "department": "Partnerships",
-          "active": true,
-          "img": "photos_starties/Oyku-Ozsut.jpeg",
-          "size": 24,
-          "links": {
-            "linkedin": "https://www.linkedin.com/in/oykuozsut/",
-            "website": ""
-          }
-        },
-        {
           "name": "Jan Köberle",
           "role": "",
           "department": "Partnerships",
@@ -410,11 +398,11 @@
       "borderClass": "border-white/60",
       "description": "We find the raw diamonds in the Milan's startup ecosystem, work hard with you to take the next step in your entrepreneurial journey, and most importantly, we build a community that feels like a family!",
       "lead": {
-        "name": "Alina König",
+        "name": "Jessica Tran",
         "role": "Head of People",
-        "img": "photos_starties/alina-konig.png",
+        "img": "photos_starties/jessica-tran-board.jpg",
         "links": {
-          "linkedin": "https://www.linkedin.com/in/alina-koenig/?skipRedirect=true",
+          "linkedin": "https://www.linkedin.com/in/gia-linh-jessica-tran-254283344/",
           "website": ""
         }
       },
@@ -424,8 +412,20 @@
       },
       "people": [
         {
+          "name": "Jessica Tran",
+          "role": "MD People",
+          "department": "People",
+          "active": true,
+          "img": "photos_starties/jessica-tran-board.jpg",
+          "size": 24,
+          "links": {
+            "linkedin": "https://www.linkedin.com/in/gia-linh-jessica-tran-254283344/",
+            "website": ""
+          }
+        },
+        {
           "name": "Alina König",
-          "role": "Vice President & MD People",
+          "role": "Vice President",
           "department": "People",
           "active": true,
           "img": "photos_starties/alina-konig.png",
